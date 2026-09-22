@@ -37,6 +37,6 @@ Based off this [video](https://www.youtube.com/watch?v=MHsI8hJmggI&t=3s)
 
 # 📊 Future Ambitions/side comments 
 
-- I plan to add more features in line with being in an IT department (This is my first time doing this so bear with my unfamiliarity of active direcotries
+- I plan to add more features in line with being in an IT department (This is my first time doing this so bear with my unfamiliarity of active directories
 - Managing what applications are on each client, as well as adding specific applications to each client
 - Limting settigns/privileges 
