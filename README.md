@@ -113,7 +113,7 @@
 ## 📊 Future Ambitions
 
 > [!NOTE]
-> This is my first time working with Active Directory, so please bear with me as I learn! 
+> This is my first time working with Active Directory, so please bear with me. 
 
 - [ ] 🏢 Add more features you'd find in a real IT department
 - [ ] 📦 Manage which applications are installed on each client
